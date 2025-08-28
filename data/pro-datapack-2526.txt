@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "name": "Pro Data Pack 25/26 (Licensed)",
+    "version": "1.0.0",
+    "season": "2025/26",
+    "licensed": true,
+    "disclaimer": "This data pack contains licensed content from ProLeague Studios. All logos, names, and trademarks are property of their respective owners."
+  },
+  "competitions": [
+    {
+      "id": "comp-1",
+      "name": "Premier League",
+      "country": "England",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-1", "club-2", "club-3", "club-4", "club-5", "club-6", "club-7", "club-8", "club-9", "club-10", "club-11", "club-12", "club-13", "club-14", "club-15", "club-16", "club-17", "club-18", "club-19", "club-20"]
+    },
+    {
+      "id": "comp-2",
+      "name": "La Liga",
+      "country": "Spain",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-21", "club-22", "club-23", "club-24", "club-25", "club-26", "club-27", "club-28", "club-29", "club-30", "club-31", "club-32", "club-33", "club-34", "club-35", "club-36", "club-37", "club-38", "club-39", "club-40"]
+    },
+    // Add all other licensed leagues (20+ countries, 4 tiers each)
+  ],
+  "clubs": [
+    {
+      "id": "club-1",
+      "name": "Manchester City",
+      "country": "England",
+      "competitionId": "comp-1",
+      "stadium": {
+        "name": "Etihad Stadium",
+        "capacity": 53400
+      },
+      "players": [
+        {
+          "id": "player-1",
+          "name": "Erling Haaland",
+          "age": 23,
+          "position": "FW",
+          "attributes": {
+            "pace": 19,
+            "shooting": 19,
+            "passing": 17,
+            "dribbling": 18,
+            "defending": 15,
+            "physical": 19,
+            "overall": 18
+          },
+          "contract": {
+            "salary": 25000000,
+            "expires": "2027-06-30"
+          },
+          "condition": 95,
+          "morale": 90
+        },
+        // Add all 25+ players for this club
+      ]
+    },
+    // Add all 20+ clubs in Premier League
+  ]
+}

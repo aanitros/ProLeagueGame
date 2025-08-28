@@ -1,0 +1,160 @@
+{
+  "metadata": {
+    "name": "No Data Pack (25/26 Unlicensed)",
+    "version": "1.0.0",
+    "season": "2025/26",
+    "licensed": false
+  },
+  "competitions": [
+    {
+      "id": "comp-1",
+      "name": "English First Division",
+      "country": "England",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-1", "club-2", "club-3", "club-4", "club-5", "club-6", "club-7", "club-8", "club-9", "club-10", "club-11", "club-12", "club-13", "club-14", "club-15", "club-16", "club-17", "club-18", "club-19", "club-20"]
+    },
+    {
+      "id": "comp-2",
+      "name": "Spanish First Division",
+      "country": "Spain",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-21", "club-22", "club-23", "club-24", "club-25", "club-26", "club-27", "club-28", "club-29", "club-30", "club-31", "club-32", "club-33", "club-34", "club-35", "club-36", "club-37", "club-38", "club-39", "club-40"]
+    },
+    {
+      "id": "comp-3",
+      "name": "German First Division",
+      "country": "Germany",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-41", "club-42", "club-43", "club-44", "club-45", "club-46", "club-47", "club-48", "club-49", "club-50", "club-51", "club-52", "club-53", "club-54", "club-55", "club-56", "club-57", "club-58", "club-59", "club-60"]
+    },
+    {
+      "id": "comp-4",
+      "name": "Italian First Division",
+      "country": "Italy",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-61", "club-62", "club-63", "club-64", "club-65", "club-66", "club-67", "club-68", "club-69", "club-70", "club-71", "club-72", "club-73", "club-74", "club-75", "club-76", "club-77", "club-78", "club-79", "club-80"]
+    },
+    {
+      "id": "comp-5",
+      "name": "French First Division",
+      "country": "France",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-81", "club-82", "club-83", "club-84", "club-85", "club-86", "club-87", "club-88", "club-89", "club-90", "club-91", "club-92", "club-93", "club-94", "club-95", "club-96", "club-97", "club-98", "club-99", "club-100"]
+    },
+    // Add all other leagues (15+ countries, 4 tiers each)
+  ],
+  "clubs": [
+    {
+      "id": "club-1",
+      "name": "Man Blue",
+      "country": "England",
+      "competitionId": "comp-1",
+      "stadium": {
+        "name": "Etihad Stadium",
+        "capacity": 53400
+      },
+      "players": [
+        {
+          "id": "player-1",
+          "name": "Orling Holland",
+          "age": 21,
+          "position": "FW",
+          "attributes": {
+            "pace": 19,
+            "shooting": 18,
+            "passing": 17,
+            "dribbling": 19,
+            "defending": 15,
+            "physical": 18,
+            "overall": 18
+          },
+          "contract": {
+            "salary": 15000000,
+            "expires": "2027-06-30"
+          },
+          "condition": 95,
+          "morale": 90
+        },
+        {
+          "id": "player-2",
+          "name": "Kai Havertz",
+          "age": 24,
+          "position": "MF",
+          "attributes": {
+            "pace": 17,
+            "shooting": 16,
+            "passing": 19,
+            "dribbling": 18,
+            "defending": 16,
+            "physical": 17,
+            "overall": 17
+          },
+          "contract": {
+            "salary": 12000000,
+            "expires": "2026-06-30"
+          },
+          "condition": 92,
+          "morale": 88
+        },
+        // Add all 25+ players for this club
+      ]
+    },
+    {
+      "id": "club-2",
+      "name": "Arsenal",
+      "country": "England",
+      "competitionId": "comp-1",
+      "stadium": {
+        "name": "Emirates Stadium",
+        "capacity": 60704
+      },
+      "players": [
+        {
+          "id": "player-3",
+          "name": "Bukayo Saka",
+          "age": 22,
+          "position": "FW",
+          "attributes": {
+            "pace": 18,
+            "shooting": 17,
+            "passing": 16,
+            "dribbling": 19,
+            "defending": 14,
+            "physical": 17,
+            "overall": 17
+          },
+          "contract": {
+            "salary": 13000000,
+            "expires": "2026-06-30"
+          },
+          "condition": 94,
+          "morale": 91
+        },
+        // Add all 25+ players for this club
+      ]
+    },
+    // Add all 20+ clubs in English First Division
+  ],
+  "fixtures": [
+    {
+      "id": "fixture-1",
+      "home": "club-1",
+      "away": "club-2",
+      "date": "2025-07-12T15:00:00Z",
+      "competitionId": "comp-1"
+    },
+    {
+      "id": "fixture-2",
+      "home": "club-3",
+      "away": "club-4",
+      "date": "2025-07-12T17:30:00Z",
+      "competitionId": "comp-1"
+    },
+    // Add all fixtures for the season
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "name": "Retro Data Pack 01/02 (Licensed)",
+    "version": "1.0.0",
+    "season": "2001/02",
+    "licensed": true,
+    "disclaimer": "This data pack contains licensed content from ProLeague Studios. All logos, names, and trademarks are property of their respective owners."
+  },
+  "competitions": [
+    {
+      "id": "comp-1",
+      "name": "Premier League",
+      "country": "England",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-1", "club-2", "club-3", "club-4", "club-5", "club-6", "club-7", "club-8", "club-9", "club-10", "club-11", "club-12", "club-13", "club-14", "club-15", "club-16", "club-17", "club-18", "club-19", "club-20"]
+    },
+    // Add all other leagues from 2001/02 season
+  ],
+  "clubs": [
+    {
+      "id": "club-1",
+      "name": "Arsenal",
+      "country": "England",
+      "competitionId": "comp-1",
+      "stadium": {
+        "name": "Highbury Stadium",
+        "capacity": 38418
+      },
+      "players": [
+        {
+          "id": "player-1",
+          "name": "Thierry Henry",
+          "age": 23,
+          "position": "FW",
+          "attributes": {
+            "pace": 18,
+            "shooting": 19,
+            "passing": 16,
+            "dribbling": 18,
+            "defending": 14,
+            "physical": 17,
+            "overall": 17
+          },
+          "contract": {
+            "salary": 12000000,
+            "expires": "2003-06-30"
+          },
+          "condition": 92,
+          "morale": 88
+        },
+        // Add all 25+ players from 2001/02 season
+      ]
+    },
+    // Add all 20 clubs from 2001/02 Premier League
+  ]
+}

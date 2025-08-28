@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "name": "Modern Classic Data Pack 18/19 (Licensed)",
+    "version": "1.0.0",
+    "season": "2018/19",
+    "licensed": true,
+    "disclaimer": "This data pack contains licensed content from ProLeague Studios. All logos, names, and trademarks are property of their respective owners."
+  },
+  "competitions": [
+    {
+      "id": "comp-1",
+      "name": "Premier League",
+      "country": "England",
+      "type": "league",
+      "tier": 1,
+      "clubs": ["club-1", "club-2", "club-3", "club-4", "club-5", "club-6", "club-7", "club-8", "club-9", "club-10", "club-11", "club-12", "club-13", "club-14", "club-15", "club-16", "club-17", "club-18", "club-19", "club-20"]
+    },
+    // Add all other leagues from 2018/19 season
+  ],
+  "clubs": [
+    {
+      "id": "club-1",
+      "name": "Liverpool",
+      "country": "England",
+      "competitionId": "comp-1",
+      "stadium": {
+        "name": "Anfield",
+        "capacity": 54074
+      },
+      "players": [
+        {
+          "id": "player-1",
+          "name": "Mohamed Salah",
+          "age": 27,
+          "position": "FW",
+          "attributes": {
+            "pace": 19,
+            "shooting": 18,
+            "passing": 17,
+            "dribbling": 19,
+            "defending": 14,
+            "physical": 18,
+            "overall": 18
+          },
+          "contract": {
+            "salary": 18000000,
+            "expires": "2021-06-30"
+          },
+          "condition": 94,
+          "morale": 92
+        },
+        // Add all 25+ players from 2018/19 season
+      ]
+    },
+    // Add all 20 clubs from 2018/19 Premier League
+  ]
+}

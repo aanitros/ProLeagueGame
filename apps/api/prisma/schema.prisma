@@ -1,0 +1,202 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["fullTextSearch", "trigonometry"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  saves     Save[]
+  rooms     Room[]
+  createdAt DateTime @default(now())
+  ready     Boolean  @default(false)
+  isAdmin   Boolean  @default(false)
+}
+
+model Save {
+  id          String   @id @default(uuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  data        Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  isSynced    Boolean  @default(false)
+  name        String
+  description String
+}
+
+model DataPack {
+  id          String   @id @default(uuid())
+  name        String
+  version     String
+  season      String
+  licensed    Boolean
+  content     Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  isActive    Boolean  @default(false)
+}
+
+model Room {
+  id          String   @id @default(uuid())
+  name        String
+  hostId      String
+  host        User     @relation(fields: [hostId], references: [id])
+  players     User[]
+  dataPackId  String?
+  dataPack    DataPack? @relation(fields: [dataPackId], references: [id])
+  startDate   DateTime
+  status      String   @default("lobby")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Universe {
+  id          String   @id @default(uuid())
+  roomId      String
+  room        Room     @relation(fields: [roomId], references: [id])
+  startDate   DateTime
+  status      String   @default("active")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Fixture {
+  id          String   @id @default(uuid())
+  homeTeamId  String
+  homeTeam    Club     @relation(fields: [homeTeamId], references: [id])
+  awayTeamId  String
+  awayTeam    Club     @relation(fields: [awayTeamId], references: [id])
+  date        DateTime
+  score       Json?
+  status      String   @default("scheduled")
+  competitionId String
+  competition Competition @relation(fields: [competitionId], references: [id])
+  roomId      String
+  room        Room     @relation(fields: [roomId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  attendance  Int?
+  referee     String?
+  weather     Json?
+  events      Json?
+}
+
+model Club {
+  id          String   @id @default(uuid())
+  name        String
+  country     String
+  players     Player[]
+  staff       Staff[]
+  finances    Json
+  competitionId String
+  competition Competition @relation(fields: [competitionId], references: [id])
+  roomId      String
+  room        Room     @relation(fields: [roomId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  stadium     Json
+  reputation  Int
+  tactics     Json?
+}
+
+model Player {
+  id          String   @id @default(uuid())
+  name        String
+  age         Int
+  position    String
+  attributes  Json
+  contract    Json
+  condition   Int
+  morale      Int
+  clubId      String
+  club        Club     @relation(fields: [clubId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  value       Int?
+  nationalTeamId String?
+  nationalTeam NationalTeam? @relation(fields: [nationalTeamId], references: [id])
+  injury      Json?
+  fitness     Json?
+  role        String?
+}
+
+model Staff {
+  id          String   @id @default(uuid())
+  name        String
+  role        String
+  attributes  Json
+  clubId      String
+  club        Club     @relation(fields: [clubId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Competition {
+  id          String   @id @default(uuid())
+  name        String
+  country     String
+  type        String
+  tier        Int
+  clubs       Club[]
+  fixtures    Fixture[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model NationalTeam {
+  id          String   @id @default(uuid())
+  name        String
+  country     String
+  players     Player[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Transfer {
+  id          String   @id @default(uuid())
+  playerId    String
+  player      Player   @relation(fields: [playerId], references: [id])
+  fromClubId  String
+  fromClub    Club     @relation(fields: [fromClubId], references: [id])
+  toClubId    String
+  toClub      Club     @relation(fields: [toClubId], references: [id])
+  type        String
+  fee         Int
+  status      String   @default("pending")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  expires     DateTime
+}
+
+model ScoutReport {
+  id          String   @id @default(uuid())
+  playerId    String
+  player      Player   @relation(fields: [playerId], references: [id])
+  clubId      String
+  club        Club     @relation(fields: [clubId], references: [id])
+  scoutId     String
+  scout       Staff    @relation(fields: [scoutId], references: [id])
+  report      Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model TrainingCycle {
+  id          String   @id @default(uuid())
+  clubId      String
+  club        Club     @relation(fields: [clubId], references: [id])
+  type        String
+  intensity   Int
+  duration    Int
+  players     Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  status      String   @default("scheduled")
+}

@@ -1,0 +1,300 @@
+{
+  "app": {
+    "title": "ProLeague",
+    "subtitle": "The Ultimate Football Management Experience",
+    "loading": "Loading ProLeague...",
+    "error": {
+      "title": "Something went wrong",
+      "message": "We've encountered an error. Please try again or contact support.",
+      "retry": "Retry",
+      "support": "Contact Support"
+    },
+    "disclaimer": {
+      "title": "Important Disclaimer",
+      "fanPack": "These Data Packs listed are created and distributed by our dedicated fan community, not affiliated with or endorsed by ProLeague Studios. Its content can modify logos and names of competitions, clubs, players, trophies, adboards and stadiums. ProLeague Studios does not claim ownership, review, or control over the content of these packs and expressly disclaim any responsibility or liability for any potential copyright or trademark infringement contained within these packs."
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "game": "Game",
+    "squad": "Squad",
+    "tactics": "Tactics",
+    "fixtures": "Fixtures",
+    "transfers": "Transfers",
+    "training": "Training",
+    "scouts": "Scouting",
+    "finances": "Finances",
+    "vision": "Club Vision",
+    "multiplayer": "Multiplayer",
+    "admin": "Admin",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "buttons": {
+    "start": "Start Game",
+    "continue": "Continue",
+    "newGame": "New Game",
+    "loadGame": "Load Game",
+    "saveGame": "Save Game",
+    "back": "Back",
+    "next": "Next",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "select": "Select",
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "import": "Import",
+    "export": "Export",
+    "sync": "Sync Now",
+    "resolve": "Resolve Conflicts",
+    "host": "Host Game",
+    "join": "Join Game",
+    "leave": "Leave Game",
+    "ready": "Ready",
+    "advance": "Advance Calendar",
+    "retire": "Retire",
+    "hire": "Hire",
+    "fire": "Fire",
+    "offer": "Make Offer",
+    "negotiate": "Negotiate",
+    "scout": "Scout Player",
+    "train": "Train",
+    "rest": "Rest",
+    "play": "Play Match",
+    "simulate": "Simulate",
+    "watch": "Watch Live"
+  },
+  "gameFlow": {
+    "singleplayer": {
+      "title": "Single Player",
+      "description": "Start your managerial career in single player mode",
+      "dataPack": {
+        "title": "Select Data Pack",
+        "description": "Choose the database that will power your game world",
+        "none": "No Data Pack (25/26 Unlicensed)",
+        "licensed2526": "Fully Licensed 25/26 Season (Fan Made)",
+        "retro0102": "Retro Fully Licensed 01/02 Season (Fan Made)",
+        "classic1819": "Modern Classic 18/19 Season (Fan Made)"
+      },
+      "profile": {
+        "title": "Create Your Profile",
+        "description": "Set up your managerial identity",
+        "name": "Manager Name",
+        "nationality": "Nationality",
+        "birthDate": "Date of Birth",
+        "favoriteClub": "Favorite Club",
+        "playStyle": "Preferred Play Style",
+        "difficulty": "Game Difficulty"
+      },
+      "league": {
+        "title": "Select League",
+        "description": "Choose the league you want to manage in",
+        "search": "Search leagues...",
+        "reputation": "League Reputation",
+        "teams": "Number of Teams",
+        "startDate": "Season Start Date"
+      },
+      "club": {
+        "title": "Select Club",
+        "description": "Choose your team to manage",
+        "search": "Search clubs...",
+        "reputation": "Club Reputation",
+        "budget": "Transfer Budget",
+        "squadSize": "Squad Size",
+        "stadium": "Stadium Capacity",
+        "expectations": "Board Expectations"
+      },
+      "universe": {
+        "title": "Universe Setup",
+        "description": "Configure your game world",
+        "startDate": "Start Date",
+        "leaguesLoaded": "Leagues Loaded",
+        "playersLoaded": "Players Loaded",
+        "databaseSize": "Database Size",
+        "advancedOptions": "Advanced Options",
+        "realisticTransfers": "Realistic Transfer Market",
+        "youthDevelopment": "Enhanced Youth Development",
+        "financialControls": "Strict Financial Controls",
+        "injuryFrequency": "Injury Frequency",
+        "difficulty": "Game Difficulty"
+      }
+    },
+    "multiplayer": {
+      "title": "Multiplayer",
+      "description": "Play with friends in online multiplayer mode",
+      "host": {
+        "title": "Host Game",
+        "description": "Set up a new multiplayer game session",
+        "gameName": "Game Name",
+        "maxPlayers": "Max Players",
+        "password": "Password (optional)",
+        "dataPack": "Data Pack",
+        "startDate": "Start Date",
+        "leagues": "Leagues to Include"
+      },
+      "join": {
+        "title": "Join Game",
+        "description": "Join an existing multiplayer session",
+        "gameCode": "Game Code",
+        "password": "Password (if required)",
+        "search": "Search for games..."
+      },
+      "lobby": {
+        "title": "Game Lobby",
+        "players": "Players",
+        "status": "Status",
+        "club": "Selected Club",
+        "ready": "Ready",
+        "startGame": "Start Game",
+        "kick": "Kick Player",
+        "settings": "Game Settings",
+        "chat": "Lobby Chat"
+      },
+      "sync": {
+        "title": "Sync Review",
+        "description": "Review changes before syncing with the host",
+        "conflicts": "Conflicts Found",
+        "localChanges": "Your Local Changes",
+        "remoteChanges": "Host Changes",
+        "resolveAll": "Resolve All Conflicts",
+        "acceptLocal": "Keep Local",
+        "acceptRemote": "Accept Host Version",
+        "merge": "Merge Changes"
+      }
+    },
+    "offline": {
+      "title": "Offline Mode",
+      "description": "Play while offline and sync later",
+      "queue": "Action Queue",
+      "lastSync": "Last Synced",
+      "conflicts": "Conflicts to Resolve",
+      "syncNow": "Sync Now",
+      "queueAction": "Queue for Sync",
+      "discard": "Discard Changes"
+    }
+  },
+  "database": {
+    "entities": {
+      "competition": "Competition",
+      "club": "Club",
+      "player": "Player",
+      "fixture": "Fixture",
+      "staff": "Staff Member",
+      "transfer": "Transfer",
+      "scoutReport": "Scout Report",
+      "youthIntake": "Youth Intake",
+      "saveSlot": "Save Slot",
+      "trainingCycle": "Training Cycle"
+    },
+    "validation": {
+      "minPlayers": "Each club must have at least 23 players",
+      "uniqueIds": "All entities must have unique IDs",
+      "noOrphans": "No orphaned references allowed",
+      "schemaValid": "Data must match schema requirements"
+    }
+  },
+  "admin": {
+    "dataPacks": {
+      "title": "Data Pack Manager",
+      "import": "Import Data Pack",
+      "export": "Export Data Pack",
+      "validate": "Validate Pack",
+      "activate": "Activate Pack",
+      "delete": "Delete Pack",
+      "hotSwap": "Hot Swap (Admin Only)",
+      "warnings": {
+        "validationFailed": "Data pack validation failed",
+        "missingFields": "Required fields are missing",
+        "duplicateIds": "Duplicate IDs found",
+        "orphanReferences": "Orphaned references detected"
+      }
+    },
+    "database": {
+      "title": "Database Viewer",
+      "search": "Search database...",
+      "filter": "Filter by type",
+      "export": "Export Selection",
+      "edit": "Edit Record",
+      "delete": "Delete Record",
+      "confirmDelete": "Are you sure you want to delete this record? This action cannot be undone."
+    },
+    "conflicts": {
+      "title": "Conflict Resolver",
+      "autoResolve": "Auto-Resolve All",
+      "manualReview": "Manual Review",
+      "conflict": "Conflict {{index}} of {{total}}",
+      "local": "Your Version",
+      "remote": "Server Version",
+      "resolution": "Resolution",
+      "keepLocal": "Keep Local Version",
+      "keepRemote": "Use Server Version",
+      "merge": "Merge Changes",
+      "next": "Next Conflict",
+      "previous": "Previous Conflict",
+      "finish": "Finish Resolving"
+    }
+  },
+  "game": {
+    "dashboard": {
+      "title": "Manager Dashboard",
+      "welcome": "Welcome back, {{name}}",
+      "nextFixture": "Next Fixture",
+      "leaguePosition": "League Position",
+      "clubValue": "Club Value",
+      "transferBudget": "Transfer Budget",
+      "wageBudget": "Wage Budget",
+      "quickActions": "Quick Actions",
+      "notifications": "Notifications",
+      "inbox": "Inbox",
+      "calendar": "Calendar"
+    },
+    "squad": {
+      "title": "Squad",
+      "firstTeam": "First Team",
+      "reserves": "Reserves",
+      "youth": "Youth Team",
+      "onLoan": "Out on Loan",
+      "position": "Position",
+      "name": "Name",
+      "age": "Age",
+      "nat": "Nat.",
+      "value": "Value",
+      "wage": "Wage",
+      "contract": "Contract",
+      "condition": "Condition",
+      "morale": "Morale",
+      "ability": "Ability",
+      "potential": "Potential",
+      "actions": "Actions",
+      "sortBy": "Sort by",
+      "filter": "Filter players...",
+      "tactics": "View in Tactics",
+      "profile": "View Profile",
+      "offerContract": "Offer New Contract",
+      "transferList": "Transfer List",
+      "loanList": "Loan List",
+      "release": "Release Player"
+    },
+    "tactics": {
+      "title": "Tactics",
+      "formation": "Formation",
+      "mentality": "Team Mentality",
+      "teamInstructions": "Team Instructions",
+      "playerInstructions": "Player Instructions",
+      "setPieces": "Set Pieces",
+      "oppositionInstructions": "Opposition Instructions",
+      "save": "Save Tactics",
+      "reset": "Reset to Default",
+      "load": "Load Preset",
+      "savePreset": "Save as Preset",
+      "pitch": "Tactics Pitch",
+      "player": "Player",
+      "role": "Role/Duty",
+      "intensity": "Pressing Intensity",
+      "creativity": "Creative Freedom",
+      "saveAs": "Save tactics as..."
+    }
+  }
+}
